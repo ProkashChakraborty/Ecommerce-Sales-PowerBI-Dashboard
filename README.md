@@ -51,5 +51,5 @@ Use the interactive filters and slicers on the report canvas to explore metrics 
 
 ## 👤 Author
 Prokash Chakraborty
-
+*Connect with me on [LinkedIn](https://www.linkedin.com/in/prokash-chakraborty-97989322a)*
 Data Operations & Business Intelligence Enthusiast | Excel • SQL • Power BI • Python
